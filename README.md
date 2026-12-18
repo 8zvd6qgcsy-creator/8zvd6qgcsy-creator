@@ -17,6 +17,7 @@
 
 | 项目 | 是什么 | 技术 |
 | :--- | :--- | :--- |
+| **[cs-hall-of-fame](https://github.com/8zvd6qgcsy-creator/cs-hall-of-fame)** | **CS 名人堂** —— 选手抽卡游戏：抽卡集卡、图鉴与名人堂，打开 index.html 即可玩 | `HTML` `JavaScript` |
 | **[timecuppp](https://github.com/8zvd6qgcsy-creator/timecuppp)** | **TimeCup 时间水杯** —— 把时间流逝画成杯里流动的水，事件变成漂在水面的 emoji；配三种尺寸的桌面小组件 | `Swift` `SwiftUI` `WidgetKit` `CoreMotion` |
 | **[dsh-proof-board](https://github.com/8zvd6qgcsy-creator/dsh-proof-board)** | **审阅台** —— DeepSeek Harness 的交付物审阅台：工作区的 PPT / 文档 / 网页排成一墙卡片，批注一句话直接回流给 agent | `JavaScript` `DSH Plugin` `officeKit` |
 | **[jijillaa](https://github.com/8zvd6qgcsy-creator/jijillaa)** | **DeepSeek 余额监控** —— 每小时查一次余额，用 Bark 推到手机，跑在 GitHub Actions 上 | `Python` `GitHub Actions` |
