@@ -45,3 +45,16 @@
 <p align="center">
   <sub>喜欢把抽象的东西（时间、上下文、评审意见）做成能看见、能摸到的东西。</sub>
 </p>
+
+
+---
+
+### 🧭 项目导览
+
+上面的项目大致分三类，可以按兴趣挑一个点进去：
+
+- **做着玩的**：[cs-hall-of-fame](https://github.com/8zvd6qgcsy-creator/cs-hall-of-fame) 是打开网页就能玩的 CS 选手抽卡游戏；[timecuppp](https://github.com/8zvd6qgcsy-creator/timecuppp) 是把倒计时画成水杯的 iOS 小组件，事件漂在水面上。
+- **给 AI 工作流用的**：[dsh-proof-board](https://github.com/8zvd6qgcsy-creator/dsh-proof-board) 把 agent 的交付物摆成审阅墙，逐项批注再交回 agent 修改；[binbin666](https://github.com/8zvd6qgcsy-creator/binbin666)（Codex Lean）压缩重复上下文与本地日志，同时保留必要的验证步骤；[jijillaa](https://github.com/8zvd6qgcsy-creator/jijillaa) 每小时查一次 DeepSeek 余额并用 Bark 推送到手机，全程跑在 GitHub Actions 上。
+- **课程设计**：[-](https://github.com/8zvd6qgcsy-creator/-) 是用 C 语言写的校园选课记录检索系统，练习了 AVL 树、哈希表、外部排序与数据持久化。
+
+每个仓库的 README 里都写了功能、运行方式和技术栈，想试哪个直接照着做即可。
